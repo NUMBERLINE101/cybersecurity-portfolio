@@ -11,6 +11,7 @@ The exercises provide hands-on experience in cybersecurity, including digital fo
 | Day | Challenge | Focus | Write-up |
 |---|---|---|---|
 | 01 | Who's Home? | Windows Account Investigation and Event Log Analysis | [View Write-up](day-01-whos-home/) |
+| 02 | Key Under the Mat | Password Security and Authentication | [View Learning Note](day-02-key-under-the-mat/) |
 
 ## Learning Objectives
 
