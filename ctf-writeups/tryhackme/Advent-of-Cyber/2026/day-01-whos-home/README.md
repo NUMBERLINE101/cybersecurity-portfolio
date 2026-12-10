@@ -159,12 +159,21 @@ The screenshot included in this repository has had the challenge flag redacted.
 
 ## Evidence index
 
-| File | Description |
-|---|---|
-| `screenshots/administrators-group.png` | Administrators group membership |
-| `screenshots/account-creation-event-4720.png` | User account creation event |
-| `screenshots/successful-logons-event-4624.png` | Successful logon event review |
-| `screenshots/account-disabled-redacted.png` | Account disablement confirmation, with flag redacted |
+### 1. Administrators Group Membership
+
+![Administrators group membership](screenshots/administrators-group.png)
+
+### 2. Account Creation — Event ID 4720
+
+![Account creation event](screenshots/account-creation-event-4720.png)
+
+### 3. Successful Logons — Event ID 4624
+
+![Successful logons event](screenshots/successful-logons-event-4624.png)
+
+### 4. Account Disabled
+
+![Account disabled confirmation](screenshots/account-disabled-redacted.png)
 
 ## Notes
 
