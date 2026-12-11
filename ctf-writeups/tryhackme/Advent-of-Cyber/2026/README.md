@@ -14,6 +14,7 @@ The exercises provide hands-on experience in cybersecurity, including digital fo
 | 02 | Key Under the Mat | Password Security and Authentication | [View Learning Note](day-02-key-under-the-mat/) |
 | 03 | Gone Phishing | Phishing Detection and Email Analysis | [View Write-up](day-03-gone-phishing/) |
 | 04 | /home Alone | Linux Command-Line and System Investigation | [View Write-up](day-04-home-alone/) |
+| 05 | Open House | Open Source Intelligence (OSINT) | [View Write-up](day-05-open-house/) |
 
 ## Learning Objectives
 
