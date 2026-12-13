@@ -16,6 +16,7 @@ The exercises provide hands-on experience in cybersecurity, including digital fo
 | 04 | /home Alone | Linux Command-Line and System Investigation | [View Write-up](day-04-home-alone/) |
 | 05 | Open House | Open Source Intelligence (OSINT) | [View Write-up](day-05-open-house/) |
 | 06 | hLLM Alone | AI and Large Language Model Fundamentals | [View Write-up](day-06-hllm-alone/) |
+| 07 | Home (Page) Alone | Web Fundamentals: HTML, CSS, DNS and HTTP | [View Write-up](day-07-home-page-alone/) |
 
 ## Learning Objectives
 
