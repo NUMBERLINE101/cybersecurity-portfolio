@@ -20,6 +20,7 @@ The exercises provide hands-on experience in cybersecurity, including digital fo
 | 08 | Behind Every Door | Web Enumeration and Directory Discovery | [View Write-up](day-08-behind-every-door/) |
 | 09 | Next Door Neighbour | IDOR and Broken Access Control | [View Write-up](day-09-next-door-neighbour/) |
 | 10 | Let Myself In | SQL Injection and Authentication Bypass | [View Write-up](day-10-let-myself-in/) |
+| 11 | Say the Magic Words | AI Security and Prompt Injection | [View Write-up](day-11-say-the-magic-words/) |
 
 ## Learning Objectives
 
