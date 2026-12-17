@@ -23,6 +23,7 @@ The exercises provide hands-on experience in cybersecurity, including digital fo
 | 11 | Say the Magic Words | AI Security and Prompt Injection | [View Write-up](day-11-say-the-magic-words/) |
 | 12 | Last Cookie Standing | Race Conditions and Concurrent Requests | [View Write-up](day-12-last-cookie-standing/) |
 | 13 | Neighbourhood Watch | SIEM Operations and SOC Alert Investigation | [View Write-up](day-13-neighbourhood-watch/) |
+| 14 | The Pickpocket | Malware Awareness and Information Stealers | [View Write-up](day-14-the-pickpocket/) |
 
 ## Learning Objectives
 
