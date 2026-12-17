@@ -22,6 +22,7 @@ The exercises provide hands-on experience in cybersecurity, including digital fo
 | 10 | Let Myself In | SQL Injection and Authentication Bypass | [View Write-up](day-10-let-myself-in/) |
 | 11 | Say the Magic Words | AI Security and Prompt Injection | [View Write-up](day-11-say-the-magic-words/) |
 | 12 | Last Cookie Standing | Race Conditions and Concurrent Requests | [View Write-up](day-12-last-cookie-standing/) |
+| 13 | Neighbourhood Watch | SIEM Operations and SOC Alert Investigation | [View Write-up](day-13-neighbourhood-watch/) |
 
 ## Learning Objectives
 
