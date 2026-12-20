@@ -26,6 +26,7 @@ The exercises provide hands-on experience in cybersecurity, including digital fo
 | 14 | The Pickpocket | Malware Awareness and Information Stealers | [View Write-up](day-14-the-pickpocket/) |
 | 15 | Who Turned Out the Lights? | Network Traffic Analysis and Wireshark | [View Write-up](day-15-who-turned-out-the-lights/) |
 | 16 | Footprints in the Snow | SSH Brute-Force Detection and Authentication Log Analysis | [View Write-up](day-16-footprints-in-the-snow/) |
+| 17 | Unwrap the Evidence | Digital Forensics and Embedded File Analysis | [View Write-up](day-17-unwrap-the-evidence/) |
 ## Learning Objectives
 
 - Develop practical cybersecurity investigation skills.
