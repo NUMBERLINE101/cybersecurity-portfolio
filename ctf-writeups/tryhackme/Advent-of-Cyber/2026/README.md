@@ -29,6 +29,7 @@ The exercises provide hands-on experience in cybersecurity, including digital fo
 | 17 | Unwrap the Evidence | Digital Forensics and Embedded File Analysis | [View Write-up](day-17-unwrap-the-evidence/) |
 | 18 | Homemade | Living Off the Land (LOTL) | [View Write-up](day-18-homemade/) |
 | 19 | Battle Plan | Authorised Penetration Testing and Assessment Planning | [View Write-up](day-19-battle-plan/) |
+| 20 | Casing the Joint | Network Reconnaissance, Nmap and Port Knocking | [View Write-up](day-20-casing-the-joint/) |
 ## Learning Objectives
 
 - Develop practical cybersecurity investigation skills.
