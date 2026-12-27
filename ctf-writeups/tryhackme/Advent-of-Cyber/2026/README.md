@@ -31,6 +31,8 @@ The exercises provide hands-on experience in cybersecurity, including digital fo
 | 19 | Battle Plan | Authorised Penetration Testing and Assessment Planning | [View Write-up](day-19-battle-plan/) |
 | 20 | Casing the Joint | Network Reconnaissance, Nmap and Port Knocking | [View Write-up](day-20-casing-the-joint/) |
 | 21 | Top of the Stairs | Linux Privilege Escalation | [View Write-up](day-21-top-of-the-stairs/) |
+| 22 | Booby-Trapped Invite | AI Security and Indirect Prompt Injection | [View Write-up](day-22-booby-trapped-invite/) |
+| 22 | Booby-Trapped Invite | AI Security and Indirect Prompt Injection | [View Write-up](day-22-booby-trapped-invite/) |
 ## Learning Objectives
 
 - Develop practical cybersecurity investigation skills.
