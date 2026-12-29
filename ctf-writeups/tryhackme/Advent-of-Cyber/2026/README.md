@@ -33,6 +33,7 @@ The exercises provide hands-on experience in cybersecurity, including digital fo
 | 21 | Top of the Stairs | Linux Privilege Escalation | [View Write-up](day-21-top-of-the-stairs/) |
 | 22 | Booby-Trapped Invite | AI Security and Indirect Prompt Injection | [View Write-up](day-22-booby-trapped-invite/) |
 | 22 | Booby-Trapped Invite | AI Security and Indirect Prompt Injection | [View Write-up](day-22-booby-trapped-invite/) |
+| 23 | IAM Home Alone | AWS IAM, Role Assumption, S3 and Lambda Security | [View Write-up](day-23-iam-home-alone/) |
 ## Learning Objectives
 
 - Develop practical cybersecurity investigation skills.
