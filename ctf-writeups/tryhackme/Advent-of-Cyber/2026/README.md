@@ -34,6 +34,7 @@ The exercises provide hands-on experience in cybersecurity, including digital fo
 | 22 | Booby-Trapped Invite | AI Security and Indirect Prompt Injection | [View Write-up](day-22-booby-trapped-invite/) |
 | 22 | Booby-Trapped Invite | AI Security and Indirect Prompt Injection | [View Write-up](day-22-booby-trapped-invite/) |
 | 23 | IAM Home Alone | AWS IAM, Role Assumption, S3 and Lambda Security | [View Write-up](day-23-iam-home-alone/) |
+| 24 | Merry Christmas, Ya Filthy Animal | Advent of Cyber Capstone and Cybersecurity Revision | [View Write-up](day-24-merry-christmas-ya-filthy-animal/) |
 ## Learning Objectives
 
 - Develop practical cybersecurity investigation skills.
